@@ -1,0 +1,142 @@
+{"time": "2026-12-23T03:00:35.275090+00:00", "event": "start", "inputs": "acbf2ce78184dc58229dbb3abf846befba2c74babeeaade8a6e67de2a0059bf9", "jobs": 68, "completed": 0}
+{"time": "2026-12-23T03:00:35.279536+00:00", "event": "dispatch", "job": "control", "index": 0}
+{"time": "2026-12-23T03:00:58.680913+00:00", "event": "result", "job": "control", "index": 0, "baseline": 0, "valid": true, "hits": [], "verified": 12}
+{"time": "2026-12-23T03:05:58.564308+00:00", "event": "dispatch", "job": "constraints:59:If:43", "index": 1}
+{"time": "2026-12-23T03:06:46.147327+00:00", "event": "result", "job": "constraints:59:If:43", "index": 1, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 7}
+{"time": "2026-12-23T03:11:21.846730+00:00", "event": "dispatch", "job": "constraints:63:If:46", "index": 2}
+{"time": "2026-12-23T03:12:22.368202+00:00", "event": "result", "job": "constraints:63:If:46", "index": 2, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 7}
+{"time": "2026-12-23T03:16:45.130692+00:00", "event": "dispatch", "job": "constraints:72:If:51", "index": 3}
+{"time": "2026-12-23T03:17:43.876014+00:00", "event": "result", "job": "constraints:72:If:51", "index": 3, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 7}
+{"time": "2026-12-23T03:22:08.414071+00:00", "event": "dispatch", "job": "constraints:84:If:56", "index": 4}
+{"time": "2026-12-23T03:23:04.687741+00:00", "event": "result", "job": "constraints:84:If:56", "index": 4, "baseline": 1, "valid": true, "hits": ["tg-0009", "tg-0012"], "verified": 10}
+{"time": "2026-12-23T03:27:31.697742+00:00", "event": "dispatch", "job": "constraints:86:If:57", "index": 5}
+{"time": "2026-12-23T03:28:20.157152+00:00", "event": "result", "job": "constraints:86:If:57", "index": 5, "baseline": 0, "valid": true, "hits": ["tg-0009"], "verified": 11}
+{"time": "2026-12-23T03:32:54.981096+00:00", "event": "dispatch", "job": "constraints:93:If:62", "index": 6}
+{"time": "2026-12-23T03:33:40.025893+00:00", "event": "result", "job": "constraints:93:If:62", "index": 6, "baseline": 1, "valid": true, "hits": ["tg-0009"], "verified": 11}
+{"time": "2026-12-23T03:38:18.265575+00:00", "event": "dispatch", "job": "constraints:133:If:73", "index": 7}
+{"time": "2026-12-23T03:39:06.275275+00:00", "event": "result", "job": "constraints:133:If:73", "index": 7, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 7}
+{"time": "2026-12-23T03:43:41.548961+00:00", "event": "dispatch", "job": "constraints:137:If:74", "index": 8}
+{"time": "2026-12-23T03:44:29.640593+00:00", "event": "result", "job": "constraints:137:If:74", "index": 8, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 7}
+{"time": "2026-12-23T03:49:04.833267+00:00", "event": "dispatch", "job": "constraints:146:If:81", "index": 9}
+{"time": "2026-12-23T03:49:52.685006+00:00", "event": "result", "job": "constraints:146:If:81", "index": 9, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 7}
+{"time": "2026-12-23T03:54:28.115679+00:00", "event": "dispatch", "job": "constraints:148:If:82", "index": 10}
+{"time": "2026-12-23T03:55:16.068686+00:00", "event": "result", "job": "constraints:148:If:82", "index": 10, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 7}
+{"time": "2026-12-23T03:59:51.399284+00:00", "event": "dispatch", "job": "constraints:66:If:139", "index": 11}
+{"time": "2026-12-23T04:00:39.962937+00:00", "event": "result", "job": "constraints:66:If:139", "index": 11, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 7}
+{"time": "2026-12-23T04:05:14.682738+00:00", "event": "dispatch", "job": "constraints:73:If:148", "index": 12}
+{"time": "2026-12-23T04:06:00.510303+00:00", "event": "result", "job": "constraints:73:If:148", "index": 12, "baseline": 0, "valid": true, "hits": ["tg-0008", "tg-0012"], "verified": 10}
+{"time": "2026-12-23T04:10:37.967136+00:00", "event": "dispatch", "job": "constraints:112:If:177", "index": 13}
+{"time": "2026-12-23T04:11:24.695926+00:00", "event": "result", "job": "constraints:112:If:177", "index": 13, "baseline": 1, "valid": true, "hits": ["tg-0009", "tg-0010", "tg-0012"], "verified": 9}
+{"time": "2026-12-23T04:16:01.249520+00:00", "event": "dispatch", "job": "constraints:114:If:178", "index": 14}
+{"time": "2026-12-23T04:17:00.988651+00:00", "event": "result", "job": "constraints:114:If:178", "index": 14, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0012"], "verified": 8}
+{"time": "2026-12-23T04:21:24.533409+00:00", "event": "dispatch", "job": "constraints:116:If:179", "index": 15}
+{"time": "2026-12-23T04:22:18.134742+00:00", "event": "result", "job": "constraints:116:If:179", "index": 15, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0012"], "verified": 8}
+{"time": "2026-12-23T04:26:47.818066+00:00", "event": "dispatch", "job": "constraints:118:If:180", "index": 16}
+{"time": "2026-12-23T04:27:41.403546+00:00", "event": "result", "job": "constraints:118:If:180", "index": 16, "baseline": 1, "valid": true, "hits": ["tg-0009", "tg-0010", "tg-0012"], "verified": 9}
+{"time": "2026-12-23T04:32:11.102058+00:00", "event": "dispatch", "job": "constraints:120:If:181", "index": 17}
+{"time": "2026-12-23T04:32:58.472208+00:00", "event": "result", "job": "constraints:120:If:181", "index": 17, "baseline": 1, "valid": true, "hits": ["tg-0009", "tg-0010", "tg-0012"], "verified": 9}
+{"time": "2026-12-23T04:37:34.385480+00:00", "event": "dispatch", "job": "constraints:122:If:182", "index": 18}
+{"time": "2026-12-23T04:38:21.135501+00:00", "event": "result", "job": "constraints:122:If:182", "index": 18, "baseline": 1, "valid": true, "hits": ["tg-0009", "tg-0012"], "verified": 10}
+{"time": "2026-12-23T05:17:02.959754+00:00", "event": "dispatch", "job": "constraints:124:If:183", "index": 19}
+{"time": "2026-12-23T05:17:24.753493+00:00", "event": "result", "job": "constraints:124:If:183", "index": 19, "baseline": 1, "valid": true, "hits": ["tg-0009", "tg-0012"], "verified": 10}
+{"time": "2026-12-23T05:17:24.754502+00:00", "event": "dispatch", "job": "constraints:126:If:184", "index": 20}
+{"time": "2026-12-23T05:17:46.422224+00:00", "event": "result", "job": "constraints:126:If:184", "index": 20, "baseline": 1, "valid": true, "hits": ["tg-0009"], "verified": 11}
+{"time": "2026-12-23T05:17:46.424314+00:00", "event": "dispatch", "job": "constraints:156:If:220", "index": 21}
+{"time": "2026-12-23T13:58:33.147104+00:00", "event": "resume", "inputs": "acbf2ce78184dc58229dbb3abf846befba2c74babeeaade8a6e67de2a0059bf9", "jobs": 68, "completed": 21}
+{"time": "2026-12-23T13:58:33.149506+00:00", "event": "dispatch", "job": "constraints:156:If:220", "index": 21}
+{"time": "2026-12-23T13:58:54.780729+00:00", "event": "result", "job": "constraints:156:If:220", "index": 21, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 7}
+{"time": "2026-12-23T13:58:54.782058+00:00", "event": "dispatch", "job": "constraints:169:If:228", "index": 22}
+{"time": "2026-12-23T13:59:15.085769+00:00", "event": "result", "job": "constraints:169:If:228", "index": 22, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 7}
+{"time": "2026-12-23T13:59:15.089608+00:00", "event": "dispatch", "job": "constraints:173:If:229", "index": 23}
+{"time": "2026-12-23T13:59:34.480260+00:00", "event": "result", "job": "constraints:173:If:229", "index": 23, "baseline": 1, "valid": true, "hits": ["tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 7}
+{"time": "2026-12-23T13:59:34.484324+00:00", "event": "dispatch", "job": "constraints:157:If:404", "index": 24}
+{"time": "2026-12-23T13:59:51.522245+00:00", "event": "result", "job": "constraints:157:If:404", "index": 24, "baseline": 0, "valid": true, "hits": ["tg-0008", "tg-0010"], "verified": 10}
+{"time": "2026-12-23T13:59:51.526047+00:00", "event": "dispatch", "job": "version:54:If:39", "index": 25}
+{"time": "2026-12-23T14:00:10.435939+00:00", "event": "result", "job": "version:54:If:39", "index": 25, "baseline": 1, "valid": true, "hits": ["tg-0002", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0011", "tg-0012"], "verified": 5}
+{"time": "2026-12-23T14:00:10.460874+00:00", "event": "dispatch", "job": "version:151:If:62", "index": 26}
+{"time": "2026-12-23T14:00:29.341175+00:00", "event": "result", "job": "version:151:If:62", "index": 26, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 2}
+{"time": "2026-12-23T14:00:29.345756+00:00", "event": "dispatch", "job": "version:155:If:65", "index": 27}
+{"time": "2026-12-23T14:00:47.925784+00:00", "event": "result", "job": "version:155:If:65", "index": 27, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 2}
+{"time": "2026-12-23T14:00:47.929575+00:00", "event": "dispatch", "job": "version:159:If:68", "index": 28}
+{"time": "2026-12-23T14:01:06.942409+00:00", "event": "result", "job": "version:159:If:68", "index": 28, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 2}
+{"time": "2026-12-23T14:01:06.943899+00:00", "event": "dispatch", "job": "version:167:If:72", "index": 29}
+{"time": "2026-12-23T14:01:36.431814+00:00", "event": "result", "job": "version:167:If:72", "index": 29, "baseline": 1, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0010", "tg-0012"], "verified": 6}
+{"time": "2026-12-23T14:01:36.436294+00:00", "event": "dispatch", "job": "version:169:If:73", "index": 30}
+{"time": "2026-12-23T14:02:14.487466+00:00", "event": "result", "job": "version:169:If:73", "index": 30, "baseline": 0, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0006", "tg-0012"], "verified": 8}
+{"time": "2026-12-23T14:02:14.491399+00:00", "event": "dispatch", "job": "version:171:If:74", "index": 31}
+{"time": "2026-12-23T14:02:32.685335+00:00", "event": "result", "job": "version:171:If:74", "index": 31, "baseline": 0, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0012"], "verified": 9}
+{"time": "2026-12-23T14:02:32.689073+00:00", "event": "dispatch", "job": "version:185:If:76", "index": 32}
+{"time": "2026-12-23T14:02:50.238750+00:00", "event": "result", "job": "version:185:If:76", "index": 32, "baseline": 0, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0012"], "verified": 9}
+{"time": "2026-12-23T14:02:50.242474+00:00", "event": "dispatch", "job": "version:192:If:81", "index": 33}
+{"time": "2026-12-23T14:03:09.048655+00:00", "event": "result", "job": "version:192:If:81", "index": 33, "baseline": 1, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0008", "tg-0009", "tg-0010", "tg-0012"], "verified": 4}
+{"time": "2026-12-23T14:03:09.052389+00:00", "event": "dispatch", "job": "version:208:If:89", "index": 34}
+{"time": "2026-12-23T14:03:26.262598+00:00", "event": "result", "job": "version:208:If:89", "index": 34, "baseline": 0, "valid": true, "hits": ["tg-0006"], "verified": 11}
+{"time": "2026-12-23T14:03:26.266968+00:00", "event": "dispatch", "job": "version:58:If:126", "index": 35}
+{"time": "2026-12-23T14:03:43.837280+00:00", "event": "result", "job": "version:58:If:126", "index": 35, "baseline": 1, "valid": true, "hits": ["tg-0002", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0011", "tg-0012"], "verified": 5}
+{"time": "2026-12-23T14:03:43.840839+00:00", "event": "dispatch", "job": "version:60:If:127", "index": 36}
+{"time": "2026-12-23T14:04:02.915407+00:00", "event": "result", "job": "version:60:If:127", "index": 36, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0002", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0011", "tg-0012"], "verified": 4}
+{"time": "2026-12-23T14:04:02.919571+00:00", "event": "dispatch", "job": "version:100:If:148", "index": 37}
+{"time": "2026-12-23T14:04:24.280245+00:00", "event": "result", "job": "version:100:If:148", "index": 37, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0007", "tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 1}
+{"time": "2026-12-23T14:04:24.284450+00:00", "event": "dispatch", "job": "version:104:If:151", "index": 38}
+{"time": "2026-12-23T14:04:42.745616+00:00", "event": "result", "job": "version:104:If:151", "index": 38, "baseline": 0, "valid": true, "hits": ["tg-0004", "tg-0005", "tg-0006"], "verified": 9}
+{"time": "2026-12-23T14:04:42.750682+00:00", "event": "dispatch", "job": "version:109:If:155", "index": 39}
+{"time": "2026-12-23T14:05:01.131740+00:00", "event": "result", "job": "version:109:If:155", "index": 39, "baseline": 0, "valid": true, "hits": [], "verified": 12}
+{"time": "2026-12-23T14:05:01.135786+00:00", "event": "dispatch", "job": "version:114:If:159", "index": 40}
+{"time": "2026-12-23T14:05:19.243576+00:00", "event": "result", "job": "version:114:If:159", "index": 40, "baseline": 0, "valid": true, "hits": [], "verified": 12}
+{"time": "2026-12-23T14:05:19.245029+00:00", "event": "dispatch", "job": "version:119:If:163", "index": 41}
+{"time": "2026-12-23T14:05:36.793894+00:00", "event": "result", "job": "version:119:If:163", "index": 41, "baseline": 0, "valid": true, "hits": [], "verified": 12}
+{"time": "2026-12-23T14:05:36.795547+00:00", "event": "dispatch", "job": "version:124:If:167", "index": 42}
+{"time": "2026-12-23T14:05:53.365026+00:00", "event": "result", "job": "version:124:If:167", "index": 42, "baseline": 0, "valid": true, "hits": [], "verified": 12}
+{"time": "2026-12-23T14:05:53.368992+00:00", "event": "dispatch", "job": "version:134:If:175", "index": 43}
+{"time": "2026-12-23T14:06:11.477259+00:00", "event": "result", "job": "version:134:If:175", "index": 43, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0004", "tg-0005", "tg-0006"], "verified": 8}
+{"time": "2026-12-23T14:06:11.481041+00:00", "event": "dispatch", "job": "version:136:If:176", "index": 44}
+{"time": "2026-12-23T14:06:28.659014+00:00", "event": "result", "job": "version:136:If:176", "index": 44, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0004", "tg-0005", "tg-0006"], "verified": 8}
+{"time": "2026-12-23T14:06:28.662825+00:00", "event": "dispatch", "job": "version:159:BoolOp:199", "index": 45}
+{"time": "2026-12-23T14:06:47.097032+00:00", "event": "result", "job": "version:159:BoolOp:199", "index": 45, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 2}
+{"time": "2026-12-23T14:06:47.098338+00:00", "event": "dispatch", "job": "version:167:BoolOp:205", "index": 46}
+{"time": "2026-12-23T14:07:04.527295+00:00", "event": "result", "job": "version:167:BoolOp:205", "index": 46, "baseline": 0, "valid": true, "hits": ["tg-0003", "tg-0004"], "verified": 10}
+{"time": "2026-12-23T14:07:04.530958+00:00", "event": "dispatch", "job": "version:176:If:215", "index": 47}
+{"time": "2026-12-23T14:07:22.012191+00:00", "event": "result", "job": "version:176:If:215", "index": 47, "baseline": 0, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0012"], "verified": 9}
+{"time": "2026-12-23T14:07:22.016197+00:00", "event": "dispatch", "job": "version:192:BoolOp:223", "index": 48}
+{"time": "2026-12-23T14:07:38.458992+00:00", "event": "result", "job": "version:192:BoolOp:223", "index": 48, "baseline": 0, "valid": true, "hits": [], "verified": 12}
+{"time": "2026-12-23T14:07:38.462775+00:00", "event": "dispatch", "job": "version:196:If:229", "index": 49}
+{"time": "2026-12-23T14:07:56.128970+00:00", "event": "result", "job": "version:196:If:229", "index": 49, "baseline": 1, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0009", "tg-0010", "tg-0012"], "verified": 5}
+{"time": "2026-12-23T14:07:56.132847+00:00", "event": "dispatch", "job": "version:212:If:242", "index": 50}
+{"time": "2026-12-23T14:08:12.984070+00:00", "event": "result", "job": "version:212:If:242", "index": 50, "baseline": 0, "valid": true, "hits": ["tg-0006"], "verified": 11}
+{"time": "2026-12-23T14:08:12.985282+00:00", "event": "dispatch", "job": "version:60:BoolOp:269", "index": 51}
+{"time": "2026-12-23T14:08:30.808096+00:00", "event": "result", "job": "version:60:BoolOp:269", "index": 51, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0002", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0011", "tg-0012"], "verified": 4}
+{"time": "2026-12-23T14:08:30.811991+00:00", "event": "dispatch", "job": "version:61:If:270", "index": 52}
+{"time": "2026-12-23T14:08:57.247591+00:00", "event": "result", "job": "version:61:If:270", "index": 52, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0002", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0011", "tg-0012"], "verified": 4}
+{"time": "2026-12-23T14:08:57.252816+00:00", "event": "dispatch", "job": "version:66:If:272", "index": 53}
+{"time": "2026-12-23T14:09:35.305434+00:00", "event": "result", "job": "version:66:If:272", "index": 53, "baseline": 1, "valid": true, "hits": ["tg-0002", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0011", "tg-0012"], "verified": 5}
+{"time": "2026-12-23T14:09:35.309459+00:00", "event": "dispatch", "job": "version:91:If:295", "index": 54}
+{"time": "2026-12-23T14:10:22.194586+00:00", "event": "result", "job": "version:91:If:295", "index": 54, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0007", "tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 1}
+{"time": "2026-12-23T14:10:22.199057+00:00", "event": "dispatch", "job": "version:94:If:298", "index": 55}
+{"time": "2026-12-23T14:11:11.374549+00:00", "event": "result", "job": "version:94:If:298", "index": 55, "baseline": 1, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0007", "tg-0011", "tg-0012"], "verified": 5}
+{"time": "2026-12-23T14:11:11.378932+00:00", "event": "dispatch", "job": "version:96:If:299", "index": 56}
+{"time": "2026-12-23T14:12:01.413315+00:00", "event": "result", "job": "version:96:If:299", "index": 56, "baseline": 1, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0007", "tg-0011", "tg-0012"], "verified": 5}
+{"time": "2026-12-23T14:12:01.420276+00:00", "event": "dispatch", "job": "version:98:If:300", "index": 57}
+{"time": "2026-12-23T14:12:48.345242+00:00", "event": "result", "job": "version:98:If:300", "index": 57, "baseline": 1, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0007", "tg-0011", "tg-0012"], "verified": 5}
+{"time": "2026-12-23T14:12:48.347288+00:00", "event": "dispatch", "job": "version:100:BoolOp:301", "index": 58}
+{"time": "2026-12-23T14:13:25.905800+00:00", "event": "result", "job": "version:100:BoolOp:301", "index": 58, "baseline": 1, "valid": true, "hits": ["tg-0001", "tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0007", "tg-0008", "tg-0009", "tg-0010", "tg-0011", "tg-0012"], "verified": 1}
+{"time": "2026-12-23T14:13:25.910210+00:00", "event": "dispatch", "job": "version:176:BoolOp:412", "index": 59}
+{"time": "2026-12-23T14:13:58.254382+00:00", "event": "result", "job": "version:176:BoolOp:412", "index": 59, "baseline": 0, "valid": true, "hits": ["tg-0003"], "verified": 11}
+{"time": "2026-12-23T14:13:58.256976+00:00", "event": "dispatch", "job": "version:177:If:413", "index": 60}
+{"time": "2026-12-23T14:14:41.265998+00:00", "event": "result", "job": "version:177:If:413", "index": 60, "baseline": 0, "valid": true, "hits": ["tg-0003", "tg-0004"], "verified": 10}
+{"time": "2026-12-23T14:14:41.270886+00:00", "event": "dispatch", "job": "version:179:If:414", "index": 61}
+{"time": "2026-12-23T14:15:26.810841+00:00", "event": "result", "job": "version:179:If:414", "index": 61, "baseline": 0, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0012"], "verified": 9}
+{"time": "2026-12-23T14:15:26.815652+00:00", "event": "dispatch", "job": "version:91:BoolOp:496", "index": 62}
+{"time": "2026-12-23T14:16:14.426164+00:00", "event": "result", "job": "version:91:BoolOp:496", "index": 62, "baseline": 0, "valid": true, "hits": ["tg-0007"], "verified": 11}
+{"time": "2026-12-23T14:16:14.430808+00:00", "event": "dispatch", "job": "version:94:BoolOp:501", "index": 63}
+{"time": "2026-12-23T14:16:57.339049+00:00", "event": "result", "job": "version:94:BoolOp:501", "index": 63, "baseline": 0, "valid": true, "hits": [], "verified": 12}
+{"time": "2026-12-23T14:16:57.344260+00:00", "event": "dispatch", "job": "version:96:BoolOp:503", "index": 64}
+{"time": "2026-12-23T14:17:39.378210+00:00", "event": "result", "job": "version:96:BoolOp:503", "index": 64, "baseline": 1, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0007", "tg-0011", "tg-0012"], "verified": 5}
+{"time": "2026-12-23T14:17:39.382636+00:00", "event": "dispatch", "job": "version:98:BoolOp:505", "index": 65}
+{"time": "2026-12-23T14:18:22.578934+00:00", "event": "result", "job": "version:98:BoolOp:505", "index": 65, "baseline": 1, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0005", "tg-0006", "tg-0007", "tg-0011", "tg-0012"], "verified": 5}
+{"time": "2026-12-23T14:18:22.583941+00:00", "event": "dispatch", "job": "version:181:If:644", "index": 66}
+{"time": "2026-12-23T14:18:50.557788+00:00", "event": "result", "job": "version:181:If:644", "index": 66, "baseline": 0, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0012"], "verified": 9}
+{"time": "2026-12-23T14:18:50.561707+00:00", "event": "dispatch", "job": "version:183:If:863", "index": 67}
+{"time": "2026-12-23T14:21:07.835447+00:00", "event": "resume", "inputs": "acbf2ce78184dc58229dbb3abf846befba2c74babeeaade8a6e67de2a0059bf9", "jobs": 68, "completed": 67}
+{"time": "2026-12-23T14:21:07.839895+00:00", "event": "dispatch", "job": "version:183:If:863", "index": 67}
+{"time": "2026-12-23T14:21:21.277565+00:00", "event": "result", "job": "version:183:If:863", "index": 67, "baseline": 0, "valid": true, "hits": ["tg-0003", "tg-0004", "tg-0012"], "verified": 9}
+{"time": "2026-12-23T14:21:21.278748+00:00", "event": "complete", "elapsedSeconds": 40846.0}

@@ -1,0 +1,14 @@
+{
+  "status": "Partial snapshot",
+  "lastEvent": "2026-12-23T14:19:04.217Z",
+  "activeSeconds": 6915.346,
+  "comparisons": 134800000,
+  "mismatches": 0,
+  "mutations": 67,
+  "extraCatches": 17,
+  "survivors": 6,
+  "inconclusive": 0,
+  "mutationCampaign": "complete",
+  "rangeCampaign": "interrupted",
+  "consecutiveSixHoursVerified": false
+}
