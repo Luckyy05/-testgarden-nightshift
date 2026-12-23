@@ -65,3 +65,9 @@ Run `node dist/src/m4/cli.js main (git rev-parse HEAD)` in PowerShell after a bu
 | 2 | UNKNOWN, including stale revisions, missing access, unsupported API fields and connectivity problems |
 
 The adapter is fixture tested. Verify the live [analysis history](https://sonarcloud.io/web_api/api/project_analyses/search) and [quality gate](https://sonarcloud.io/web_api/api/qualitygates/project_status) contracts before relying on it for release. Treat UNKNOWN as a release blocker.
+
+## Development and hackathon status
+
+Tirion Desktop was the coding agent for milestones M1 through M3 and the M5 recovery test. ChatGPT/Codex coordinated development, implemented the continuous boundary and mutation campaigns, added the quality feedback adapter, assembled submission evidence, and independently verified the tests. Omega runs the workflow and two local policy agents. The optional live Tirion CLI worker was wiring-tested with stubs; a live provider run was blocked by credential availability.
+
+On 23 December 2026 the morning campaign was interrupted by a loss of laptop connectivity. It resumed from durable checkpoints that evening. The cumulative active-time counter excludes downtime, but **does not establish six consecutive unattended hours during the hackathon**. The run report retains the start and resume timestamps. The recovery replay is an evidence summary, not a recording of the live Tirion development session.
